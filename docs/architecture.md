@@ -1,4 +1,11 @@
 
+
+## Timing constraints
+
+- Systemet uppdateras var 100 ms
+- Alla kritiska funktioner ska exekvera inom denna tid
+- Controller bör exekvera < 5 ms
+
 ## Felhantering
 
 - Sensor ansvarar för att upptäcka och rapportera fel via statuskod
