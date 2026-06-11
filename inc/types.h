@@ -22,6 +22,7 @@ typedef struct {
     float temperature_c;
     unsigned long timestamp_ms;
     int sensor_ok;
+    SensorStatus status;
 } SensorReading;
 
 #endif
